@@ -9,18 +9,18 @@ Create this as your own public **`level1-capstone`** repository and keep the sam
 - My GitHub username: `aisha-ahmadi`
 - Actual public repository root URL: `https://github.com/aisha-ahmadi/level1-capstone`
 - Character/site title: `Sherlock Holmes: Case Finder`
-- Existing character with credits / original character: `existing character`
-- Intended visitor and purpose: TODO
-- Current status: preparation; implementation pending
+- Existing character with credits / original character: `Existing character created by Sir Arthur Conan Doyle; outside sources and image credits will be documented on the site and in the image-planning page`
+- Intended visitor and purpose: `Mystery readers and teens interested in classic detective fiction who want to discover and search three Sherlock Holmes case records by title`
+- Current status: `Preparation complete; implementation pending for Week 8`
 
 ## Keep the two assignments separate
 
 | Week 7 entry | Repository root URL to submit | Work |
 | --- | --- | --- |
-| Assignment 1 — Week 6 daily reuse | My existing `https://github.com/USERNAME/level1-week6` | Original Days 26–30 daily tasks; completed work can be resubmitted unchanged |
-| Assignment 2 — capstone preparation | My new `https://github.com/USERNAME/level1-capstone` | These specification/test/build plans and placeholders |
+| Assignment 1 — Week 6 daily reuse | My existing `https://github.com/aisha-ahmadi/level1-week6` | Original Days 26–30 daily tasks; completed work can be resubmitted unchanged |
+| Assignment 2 — capstone preparation | My new `https://github.com/aisha-ahmadi/level1-capstone` | These specification/test/build plans and placeholders |
 
-Replace `USERNAME` with your own username. The two URLs **differ**. Submit only the relevant root URL to each Moodle entry and complete both final submission actions. Do not upload a ZIP, screenshot, video, folder/file link, or only a live URL. Do not copy Week 6 exercises into this capstone repository, and do not create a replacement capstone repository in Week 8.
+The two URLs **differ**. Submit only the relevant root URL to each Moodle entry and complete both final submission actions. Do not upload a ZIP, screenshot, video, folder/file link, or only a live URL. Do not copy Week 6 exercises into this capstone repository, and do not create a replacement capstone repository in Week 8.
 
 ## 1. Open this starter as the working folder
 
