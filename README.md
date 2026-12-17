@@ -13,7 +13,8 @@ A three-page fictional-character website about Sherlock Holmes. It includes a ch
 - Intended visitor: Mystery readers and teens interested in classic detective fiction
 - Purpose: Help visitors discover and search three Sherlock Holmes case records by title
 - Final status: Completed and locally tested
-- GitHub Pages URL: Add the verified Pages URL here after Pages is enabled
+- GitHub Pages URL: `https://aisha-ahmadi.github.io/level1-capstone/`
+- 
 
 ## Pages
 
