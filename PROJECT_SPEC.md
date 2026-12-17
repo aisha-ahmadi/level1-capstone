@@ -1,6 +1,6 @@
 # Project specification — fictional-character site
 
-**Week 7 preparation: complete this plan; implementation remains pending.** Exactly three pages, one coherent form, and the same public `level1-capstone` repository continue into Week 8. Do not copy the private teacher implementation.
+**Final implementation specification.** The site uses exactly three pages, one coherent form, and the public `level1-capstone` repository.
 
 ## Character, visitor, and smallest useful product
 
@@ -13,27 +13,23 @@
 
 ## Exactly three pages — content and navigation plan
 
-Describe planned content only. Keep the HTML placeholders unchanged apart from appropriate title/heading/pending text; do not implement these sections or links this week.
+Describe the implemented content and keep the three pages connected with shared navigation.
 
 | File | Required purpose | My planned content |
 | --- | --- | --- |
 | `index.html` | Home and character profile | Introduce Sherlock Holmes, explain his detective skills and connection to Sir Arthur Conan Doyle, and plan a public-domain illustration with alternative text and credit. |
-| `story.html` | Story/world; gallery optional | Describe Victorian London and briefly summarize the setting for Holmes’s three featured cases. An optional gallery could show period-style public-domain images with captions and credits.l |
+| `story.html` | Story/world; gallery optional | Describe Victorian London and briefly summarize the setting for Holmes’s three featured cases. An optional gallery could show period-style public-domain images with captions and credits. |
 | `interactive.html` | One coherent Activity/Mission Finder form | Let visitors enter a fictional nickname and optionally search titles for a short Holmes case to explore. |
 
-Plan at least one meaningful image for the completed site; no image download or implementation is required this week. A complete gallery is optional.
-
-`Planning at least one meaningful public-domain illustration of Sherlock Holmes or an original illustration; no image download or implementation will be required this week.`
-
-Use a one-line text layout for each rough wireframe, such as header/navigation -> main sections -> footer. No design tool, exported image, or extra essay is needed.
+A meaningful original illustration is included on the home page with alternative text and a caption; source and character credits are documented.
 
 - Home/profile rough wireframe: `header/navigation → title and introduction → character facts and image → footer`
 - Story/world rough wireframe: `header/navigation → story heading → Victorian London context → featured cases → footer`
 - Interactive rough wireframe (form, feedback, results): `header/navigation → nickname/query form → polite feedback/count → case results → footer`
-- Shared navigation I will implement in Week 8: `A shared header with Home, Story, and Case Finder links on all three pages`
+- Shared navigation implemented on all three pages: `Profile, Story, and Case Finder` links with the current page identified
 - Shared stylesheet/script paths: `css/style.css`, `js/script.js`.
-- Readability at 320/1280, semantic structure, labels, visible focus, polite feedback: `Use semantic headings and sections, associated labels, visible focus styles, and a polite status region. Test with no horizontal overflow at 320px and 1280px.`
-- Outside text/image/character sources and planned credits: `Credit Sir Arthur Conan Doyle for creating Sherlock Holmes. Use a public-domain illustration with creator, source, license, alternative text, and caption documented in assets/images/README.md.`; also use [image planning](assets/images/README.md).
+- Readability at 320/1280, semantic structure, labels, visible focus, polite feedback: `Semantic headings and sections, associated labels, visible focus styles, and polite status regions keep the site usable at 320px and 1280px.`
+- Outside text/image/character sources and final credits: `Sherlock Holmes is credited to Arthur Conan Doyle. The profile uses AI-generated image Sherlock.png based on the user's prompt; the source, creator, and license are documented in assets/images/README.md.`; also use [image planning](assets/images/README.md).
 
 ## Three fictional records — one consistent shape
 
@@ -51,9 +47,9 @@ Plan your own thematic values. Keep `title` and `topic` as strings and `minutes`
 
 ## One form — validation, search, and visible state
 
-Plan a **required fictional nickname** and an **optional title query** together. Put `novalidate` on the planned form so the browser does not stop submission before JavaScript trims/validates the nickname. The nickname remains a required application rule. Returning focus to an invalid input is recommended; a new focus feature is not an extra preparation criterion.
+Plan a **required fictional nickname** and an **optional title keyword** together. Put `novalidate` on the planned form so the browser does not stop submission before JavaScript trims/validates the nickname. The nickname remains a required application rule. Returning focus to an invalid input is recommended.
 
-| Starting condition/action | Required future behavior | My planned wording/element/function names |
+| Starting condition/action | Implemented behavior | Planned wording/element/function names |
 | --- | --- | --- |
 | Initial page | All three records and count 3; no personalized greeting yet | `caseSearchForm`, `nicknameInput`, `titleQuery`, `greetingMessage`, `resultCount`, and `resultsList` |
 | Empty or spaces-only nickname, even after a valid submission | Clear old personalized greeting, show helpful feedback, restore all three/count 3, and do not run query search | `handleSubmit(event)` with `if (!nickname)`, `renderCases(caseRecords)`, and `return` |
@@ -63,18 +59,14 @@ Plan a **required fictional nickname** and an **optional title query** together.
 | Valid nickname plus empty/spaces-only query | Return/render all three records in a new array | Search with `""` or a trimmed empty query |
 | Repeated submit or Enter | Prevent default navigation; read current values; replace prior rows; preserve source | `event.preventDefault()`, `handleSubmit(event)` |
 
-- Planned parameterized search name/parameters/return: `searchCases(cases, query)` returns a new array of matching case objects
-- Search pattern: trim/lowercase query, compare lowercased `title.includes(...)`, explicit `for...of`/`push`, new returned array, no source mutation or DOM updates inside search.
-- Planned renderer name/parameter: `renderCases(results)`
-- Render pattern: clear once before loop, create fresh elements, set `textContent`, append, count supplied results, polite/no-match feedback.
-- Planned submit handler and current-value flow: `handleSubmit(event)` will prevent default, trim `nicknameInput.value` and `titleQuery.value`, validate the nickname, run `searchCases`, and send the result to `renderCases`
-- Explicit Clear button: optional and ungraded; it is not part of this required preparation contract.
+- Parameterized search name/parameters/return: `searchCases(cases, query)` returns a new array of matching case objects
+- Renderer name/parameter: `renderCases(results)`
+- Submit handler and current-value flow: `handleSubmit(event)` prevents default, trims `nicknameInput.value` and `titleQuery.value`, validates the nickname, runs `searchCases`, and sends the result to `renderCases`
+- Clear button: optional and not used in this implementation.
 
-## Observable acceptance criteria
+The supplied baseline criteria are the common target. The exact content and expected values match this specification and [TEST_PLAN.md](TEST_PLAN.md).
 
-These supplied baseline criteria are the common target. Customize the content/data and exact expected values in the sections above and [TEST_PLAN.md](TEST_PLAN.md); do not write another criteria essay. They are future targets, not claims of actual passes.
-
-| Baseline criterion | Expected future result |
+| Baseline criterion | Implemented or testable result |
 | --- | --- |
 | Three-page site | Home/profile, story/world (gallery optional), and one interactive page use meaningful content and shared navigation. |
 | Content and access | At least one meaningful image is planned for the completed site; character/outside sources are credited; images have useful alternatives/captions; pages are readable at 320/1280 with semantic structure and visible keyboard focus. |
@@ -88,6 +80,6 @@ These supplied baseline criteria are the common target. Customize the content/da
 - Features deliberately excluded: APIs, storage, databases, accounts, payments, frameworks, Clear button, extra packages, and additional pages
 - One question for instructor review: For the two-title multiple-match query, should I use `the`, `of`, or another title substring?
 
-No functional implementation or live deployment is due in Week 7. APIs, storage, backend/accounts/payments/frameworks and new packages are outside the required scope. Week 8 deadline, final rubric, and defense logistics are to be announced.
+No functional implementation or live deployment remains pending for this capstone. APIs, storage, backend, accounts, payments, frameworks, and new packages are outside the required scope.
 
 [Back to README](README.md).

@@ -3,10 +3,57 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Character interaction — pending</title>
+  <meta name="description" content="Search three Sherlock Holmes case records.">
+  <title>Sherlock Holmes: Case Finder | Case Finder</title>
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <h1>Sherlock Holmes: Case Finder</h1>
-  <p>Implementation pending for Week 8. Week 7 contains the specification, test plan, build plan, and placeholder files only.</p>
+  <header class="site-header">
+    <a class="brand" href="./index.html">Sherlock Holmes: <span>Case Finder</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Profile</a>
+      <a href="./story.html">Story</a>
+      <a class="active" href="./interactive.html" aria-current="page">Case Finder</a>
+    </nav>
+  </header>
+
+  <main id="main-content" class="finder-page">
+    <header class="page-heading finder-heading">
+      <p class="eyebrow">Case finder</p>
+      <h1>Choose your next case</h1>
+      <p>Enter a fictional nickname and an optional title keyword.</p>
+    </header>
+
+    <!-- Main search form; novalidate lets JavaScript handle nickname validation. -->
+    <form id="caseSearchForm" novalidate>
+      <div class="form-field">
+        <label for="nicknameInput">Fictional nickname <span aria-hidden="true">*</span></label>
+        <input id="nicknameInput" name="nickname" type="text" required autocomplete="nickname" placeholder="For example, Irene">
+      </div>
+      <div class="form-field">
+        <label for="titleQuery">Title keyword <span class="optional">(optional)</span></label>
+        <input id="titleQuery" name="titleQuery" type="text" placeholder="For example, baskervilles">
+      </div>
+      <button class="button submit-button" type="submit">Search cases</button>
+    </form>
+
+    <!-- Polite live regions announce greeting, feedback, and result updates. -->
+    <section class="feedback" aria-live="polite" aria-atomic="true">
+      <p id="greetingMessage" class="greeting"></p>
+      <p id="statusMessage">All three cases are available. Choose a title keyword to narrow the list.</p>
+    </section>
+
+    <div class="results-heading">
+      <h2>Available cases</h2>
+      <p id="resultCount" aria-live="polite">3 cases</p>
+    </div>
+    <!-- JavaScript updates the count and creates case cards inside this container. -->
+    <div id="resultsList" class="results-list"></div>
+  </main>
+
+  <footer class="site-footer">
+    <p>Character created by Arthur Conan Doyle. Case data and summaries are fictional planning content for this project.</p>
+  </footer>
+  <script src="./js/script.js" defer></script>
 </body>
 </html>

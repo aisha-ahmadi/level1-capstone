@@ -1,1 +1,387 @@
-/* Shared character-site stylesheet. Implementation pending for Week 8. */
+/* Simple Sherlock Holmes newspaper layout */
+
+/*Define CSS global color variables. */
+:root {
+  --ink: #1f2933;
+  --paper: #f2ead9;
+  --gold: #b58a45;
+  --gray: #666666;
+  --white: #ffffff;
+}
+
+/*Select all elements and set box-sizing to border-box to have width size include padding and border */
+* {
+  box-sizing: border-box;
+}
+
+/* The body removes browser margins and establishes the page's base colors and font. */
+body {
+  margin: 0; /* Remove the browser's default page margin. */
+  background: var(--paper); /* Use the shared cream-paper page color. */
+  color: var(--ink); /* Set the default text color. */
+  font-family: Arial, sans-serif; /* Use a readable sans-serif font for body text. */
+  line-height: 1.6; /* Add comfortable spacing between lines. */
+}
+
+/* Headings use a serif font. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.brand {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+/* Keep headings and the masthead brand in the dark text color. */
+h1,
+h2,
+h3,
+.brand,
+.brand span {
+  color: var(--ink);
+}
+
+/* Images scale down instead of overflowing their containers. */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Newspaper masthead */
+.site-header {
+  padding: 18px;
+  text-align: center;
+  border-bottom: 5px double var(--ink);
+  background: var(--paper);
+}
+
+.brand {
+  color: var(--ink);
+  font-size: 28px;
+  font-weight: bold;
+  text-decoration: none;
+  text-transform: uppercase;
+}
+
+.brand span {
+  color: var(--gold);
+}
+
+.site-nav {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 12px;
+  border-top: 1px solid var(--ink);
+  border-bottom: 1px solid var(--ink);
+}
+
+.site-nav a {
+  padding: 6px;
+  color: var(--ink);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.site-nav a.active {
+  color: var(--ink);
+}
+
+/* Page content */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.hero {
+  display: grid;
+  grid-template-columns: 1.4fr 0.6fr;
+  gap: 30px;
+  align-items: center;
+  padding-bottom: 30px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.hero h1,
+.page-heading h1 {
+  margin: 8px 0;
+  font-size: 48px;
+  line-height: 1.1;
+}
+
+.eyebrow {
+  color: var(--gold);
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.profile-image {
+  margin: 0;
+  padding: 8px;
+  border: 1px solid var(--ink);
+  background: var(--white);
+}
+
+.profile-image figcaption {
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+.button {
+  display: inline-block;
+  padding: 10px 16px;
+  border: 1px solid var(--ink);
+  background: var(--white);
+  color: var(--ink);
+  text-decoration: none;
+}
+
+/* Newspaper columns */
+.content-grid,
+.story-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 24px;
+  margin-top: 30px;
+}
+
+.content-grid {
+  grid-template-columns: 1fr;
+}
+
+.content-grid article,
+.story-layout article {
+  padding-right: 20px;
+  border-right: 1px solid var(--gray);
+}
+
+.content-grid article:last-child,
+.story-layout article:last-child {
+  padding-right: 0;
+  border-right: 0;
+}
+
+.content-grid article {
+  border-right: 0;
+}
+
+.content-grid h2,
+.story-layout h2,
+.featured-cases h2,
+.results-heading h2 {
+  margin-top: 0;
+  padding: 8px 0;
+  border-top: 3px solid var(--ink);
+  border-bottom: 1px solid var(--gray);
+  text-transform: uppercase;
+}
+
+.fact-list div {
+  display: grid;
+  grid-template-columns: 120px 1fr;
+  border-bottom: 1px solid #cccccc;
+  padding: 7px 0;
+}
+
+.fact-list dt {
+  font-weight: bold;
+}
+
+.fact-list dd {
+  margin: 0;
+}
+
+.page-heading {
+  padding-bottom: 20px;
+  border-bottom: 2px solid var(--ink);
+}
+
+.world-card {
+  padding: 20px;
+  background: var(--white);
+  color: var(--ink);
+}
+
+.world-number {
+  margin: 0;
+  color: var(--gold);
+  font-family: Georgia, serif;
+  font-size: 60px;
+}
+
+.featured-cases {
+  margin-top: 30px;
+}
+
+.case-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+
+.case-grid article {
+  padding: 0 14px;
+  border-left: 1px solid var(--gray);
+  border-right: 1px solid var(--gray);
+  background: var(--white);
+}
+
+.case-index {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+/* Search page */
+.finder-page {
+  max-width: 900px;
+}
+
+.finder-heading {
+  margin-bottom: 20px;
+  padding-bottom: 20px;
+  border-bottom: 3px double var(--ink);
+}
+
+form {
+  display: grid;
+  grid-template-columns: 1fr 1fr auto;
+  gap: 12px;
+  align-items: end;
+  margin: 20px 0;
+  padding: 16px;
+  border: 2px solid var(--ink);
+  background: var(--white);
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+}
+
+.optional {
+  color: var(--gray);
+}
+
+input {
+  min-height: 44px;
+  margin-top: 4px;
+  padding: 8px;
+  border: 1px solid var(--gray);
+  font: inherit;
+}
+
+input[aria-invalid="true"] {
+  border: 2px solid #990000;
+}
+
+.submit-button {
+  min-height: 44px;
+  cursor: pointer;
+  font: inherit;
+}
+
+.feedback {
+  min-height: 70px;
+}
+
+.greeting {
+  font-weight: bold;
+}
+
+.results-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+}
+
+.results-heading p {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+.results-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  padding-bottom: 40px;
+}
+
+.result-card {
+  padding: 14px;
+  border: 1px solid var(--gray);
+  background: var(--white);
+}
+
+.result-card h3 {
+  border-bottom: 1px solid var(--gray);
+  padding-bottom: 6px;
+}
+
+.result-card .minutes {
+  color: var(--gold);
+  font-weight: bold;
+}
+
+/* Footer */
+.site-footer {
+  padding: 15px;
+  border-top: 4px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  text-align: center;
+  font-size: 14px;
+}
+
+/* Simple keyboard focus */
+:focus {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+/* Mobile layout */
+@media (max-width: 720px) {
+  .site-header {
+    text-align: left;
+  }
+
+  .site-nav {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+
+  .hero,
+  .content-grid,
+  .story-layout,
+  .case-grid,
+  .results-list,
+  form {
+    grid-template-columns: 1fr;
+  }
+
+  .hero h1,
+  .page-heading h1 {
+    font-size: 36px;
+  }
+
+  .content-grid article,
+  .story-layout article {
+    padding-right: 0;
+    border-right: 0;
+  }
+
+  .submit-button {
+    width: 100%;
+  }
+
+  .fact-list div {
+    grid-template-columns: 1fr;
+  }
+}
+

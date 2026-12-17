@@ -1,10 +1,8 @@
 # Build plan and walkthrough takeaway
 
-**Week 7 preparation: write the plan and brief takeaway here. Do not implement the site yet.** Use the same `level1-capstone` repository in Week 8. Its final deadline, grading rubric, and defense logistics will be announced separately.
+**Final implementation record for the Sherlock Holmes Case Finder.** The same public `level1-capstone` repository is used for implementation and presentation.
 
-## Future implementation order
-
-Put small achievable tasks in dependency order. These are proposed steps, not completed-work claims or a fixed course calendar.
+## Implemented task order
 
 | Order | Planned small result | What I will check before moving on |
 | --- | --- | --- |

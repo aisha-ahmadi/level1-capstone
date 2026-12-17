@@ -3,10 +3,54 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Character story — pending</title>
+  <meta name="description" content="Explore the Victorian world and three mysteries featuring Sherlock Holmes.">
+  <title>Sherlock Holmes: Case Finder | Story</title>
+  <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <h1>Sherlock Holmes: Case Finder</h1>
-  <p>Implementation pending for Week 8. Week 7 contains the specification, test plan, build plan, and placeholder files only.</p>
+  <header class="site-header">
+    <a class="brand" href="./index.html">Sherlock Holmes: <span>Case Finder</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a href="./index.html">Profile</a>
+      <a class="active" href="./story.html" aria-current="page">Story</a>
+      <a href="./interactive.html">Case Finder</a>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <!-- Story-page heading introduces the Victorian setting. -->
+    <header class="page-heading">
+      <p class="eyebrow">The Holmes Archives</p>
+      <h1>The world behind the mysteries</h1>
+      <p>Foggy streets, train platforms, country estates, and crowded London clubs create the setting for Holmes's investigations.</p>
+    </header>
+
+    <section class="story-layout" aria-label="Sherlock Holmes story and cases">
+      <article>
+        <h2>A city of clues</h2>
+        <p>Holmes and Dr. Watson investigate within a fast-changing Victorian society. Small details—a footprint, a letter, or a clue left behind—can reveal a case's hidden answer.</p>
+        <p>Visitors can use the fictional Case Finder to select an investigation by title. Each result includes its themes and reading time.</p>
+      </article>
+      <aside class="world-card" aria-label="Story setting fact">
+        <p class="world-number">221B</p>
+        <p>Baker Street is Holmes's fictional London address and the meeting place for many investigations.</p>
+      </aside>
+    </section>
+
+    <!-- Featured cases are displayed in three newspaper-style cards. -->
+    <section class="featured-cases" aria-labelledby="featured-heading">
+      <h2 id="featured-heading">Three featured cases</h2>
+      <div class="case-grid">
+        <article><p class="case-index">01</p><h3>The Hound of the Baskervilles</h3><p>A legend of a supernatural hound draws Holmes toward a dangerous mystery on the countryside moors.</p></article>
+        <article><p class="case-index">02</p><h3>A Scandal in Bohemia</h3><p>A royal request brings Holmes face to face with a clever opponent and a secret worth protecting.</p></article>
+        <article><p class="case-index">03</p><h3>The Sign of the Four</h3><p>A personal promise and an old injustice lead Holmes and Watson toward treasure and betrayal.</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Character and story titles are associated with Sir Arthur Conan Doyle. Case summaries are original brief descriptions.</p>
+  </footer>
+  <script src="./js/script.js" defer></script>
 </body>
 </html>

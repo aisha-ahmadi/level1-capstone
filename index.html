@@ -3,14 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Character home — pending</title>
+  <meta name="description" content="Meet Sherlock Holmes and explore three famous fictional cases.">
+  <title>Sherlock Holmes: Case Finder | Profile</title>
 
+  <!-- Shared stylesheet controls the layout and colors for all three pages. -->
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <h1>CSherlock Holmes: Case Finder</h1>
-  <p>Implementation pending for Week 8. Week 7 contains the specification, test plan, build plan, and placeholder files only.</p>
+  <!-- Header contains the masthead and shared page navigation. -->
+  <header class="site-header">
+    <a class="brand" href="./index.html">Sherlock Holmes: <span>Case Finder</span></a>
+    <nav class="site-nav" aria-label="Main navigation">
+      <a class="active" href="./index.html" aria-current="page">Profile</a>
+      <a href="./story.html">Story</a>
+      <a href="./interactive.html">Case Finder</a>
+    </nav>
+  </header>
 
-  <script src="./js/script.js" type="text/javascript" defer></script>
+  <main id="main-content">
+    <!-- Hero introduces the character and links to the interactive finder. -->
+    <section class="hero" aria-labelledby="profile-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Consulting detective · 221B Baker Street</p>
+        <h1 id="profile-title">Sherlock Holmes</h1>
+        <p>Sherlock Holmes is a brilliant fictional detective known for close observation, logical reasoning, and a talent for uncovering details others miss.</p>
+        <a class="button" href="./interactive.html">Find a case</a>
+      </div>
+      <figure class="profile-image">
+        <img src="assets/images/Sherlock.png" alt="AI-generated illustration of Sherlock Holmes wearing a deerstalker hat and holding a pipe">
+        <figcaption>AI-generated illustration of Sherlock Holmes based on a user prompt. Holmes was created by Arthur Conan Doyle.</figcaption>
+      </figure>
+    </section>
+
+    <!-- Character facts and visitor purpose use a single-column profile grid. -->
+    <section class="content-grid" aria-labelledby="facts-heading">
+      <article>
+        <h2 id="facts-heading">Character facts</h2>
+        <dl class="fact-list">
+          <div><dt>Residence</dt><dd>221B Baker Street, London</dd></div>
+          <div><dt>Known for</dt><dd>Observation and deduction</dd></div>
+          <div><dt>Closest friend</dt><dd>Dr. John Watson</dd></div>
+          <div><dt>Specialty</dt><dd>Solving unusual mysteries</dd></div>
+        </dl>
+      </article>
+      <article>
+        <h2>For the visitor</h2>
+        <p>This Case Finder helps mystery readers quickly choose a Holmes story by title. Enter any familiar name or title keyword, or leave the optional query blank to view all three cases.</p>
+        <p>The character and stories originate with Arthur Conan Doyle. All case summaries on this project are original brief descriptions written for this site.</p>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Character created by Arthur Conan Doyle. Image: AI-generated illustration based on a ChatGPT user prompt.</p>
+  </footer>
+  <script src="./js/script.js" defer></script>
 </body>
 </html>
